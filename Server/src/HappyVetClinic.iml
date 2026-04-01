@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module version="4">
+  <component name="AdditionalModuleElements">
+    <content url="file://$MODULE_DIR$" dumb="true">
+      <sourceFolder url="file://$MODULE_DIR$/${project.build.directory}/classes" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/main/resources" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/target" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/target/classes" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/target/generated-sources" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/target/generated-sources/annotations" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/target/test-classes" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/test/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/test/resources" type="java-test-resource" />
+      <excludeFolder url="file://$MODULE_DIR$/target/generated-sources/annotations" />
+    </content>
+  </component>
+</module>
